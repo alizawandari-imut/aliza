@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SMK Santana 2 Cibatu</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    header{
+      background:#0b3d91;
+      color:white;
+      padding:15px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+
+    .logo img{
+      width:60px;
+      height:60px;
+      border-radius:50%;
+      background:white;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:25px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:yellow;
+    }
+
+    .hero{
+      height:90vh;
+      background:url('gambar6.jpg') center/cover;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.6);
+      padding:40px;
+      border-radius:10px;
+    }
+
+    .hero h1{
+      font-size:50px;
+      margin-bottom:15px;
+    }
+
+    .hero p{
+      font-size:20px;
+    }
+
+    section{
+      padding:70px 10%;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:40px;
+      color:#0b3d91;
+      font-size:35px;
+    }
+
+    .profil{
+      text-align:center;
+      line-height:1.8;
+    }
+
+    .jurusan-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:10px;
+      box-shadow:0 5px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card h3{
+      color:#0b3d91;
+      margin-bottom:15px;
+    }
+
+    .galeri{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .galeri img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:10px;
+      transition:0.3s;
+    }
+
+    .galeri img:hover{
+      transform:scale(1.05);
+    }
+
+    .kontak{
+      text-align:center;
+      line-height:2;
+      background:#0b3d91;
+      color:white;
+      border-radius:10px;
+      padding:40px;
+    }
+
+    footer{
+      background:#06265f;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:30px;
+    }
+
+    @media(max-width:768px){
+      header{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .hero h1{
+        font-size:35px;
+      }
+
+      nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <!-- GANTI DENGAN LOGO SEKOLAH -->
+      <img src="logo.png">
+
+      <div>
+        <h2>SMK Santana 2 Cibatu</h2>
+        <small>Sekolah Kejuruan Unggulan</small>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#jurusan">Jurusan</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Selamat Datang</h1>
+      <p>Di Website Resmi SMK Santana 2 Cibatu Garut</p>
+    </div>
+  </section>
+
+  <!-- PROFIL -->
+  <section id="profil">
+    <h2 class="title">Profil Sekolah</h2>
+
+    <div class="profil">
+      <p>
+        SMK Santana 2 Cibatu merupakan sekolah menengah kejuruan
+        yang berkomitmen mencetak generasi unggul, kreatif,
+        disiplin, dan siap kerja.
+      </p>
+
+      <br>
+
+      <h3>Visi</h3>
+      <p>
+        Menjadi sekolah kejuruan unggulan yang menghasilkan lulusan
+        profesional dan berkarakter.
+      </p>
+
+      <br>
+
+      <h3>Misi</h3>
+      <p>
+        • Membentuk siswa disiplin dan bertanggung jawab <br>
+        • Mengembangkan keterampilan sesuai jurusan <br>
+        • Menyiapkan lulusan siap kerja dan siap bersaing
+      </p>
+    </div>
+  </section>
+
+  <!-- JURUSAN -->
+  <section id="jurusan">
+    <h2 class="title">Jurusan</h2>
+
+    <div class="jurusan-container">
+
+      <div class="card">
+        <h3>Rekayasa Perangkat Lunak (RPL)</h3>
+        <p>
+          Belajar pemrograman, website, aplikasi mobile,
+          database, dan teknologi komputer modern.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Otomatisasi Tata Kelola Perkantoran (OTKP)</h3>
+        <p>
+          Belajar administrasi perkantoran,
+          pengarsipan, komunikasi bisnis,
+          dan pelayanan administrasi.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section id="galeri">
+    <h2 class="title">Galeri Kegiatan</h2>
+
+    <div class="galeri">
+
+      <!-- GANTI FOTO SESUAI SEKOLAH -->
+      <img src="b..jpg" alt="">
+
+      <img src="gambar3.jpg" alt="">
+
+      <img src="gambar4.jpg" alt="">
+
+      <img src="gambar5.jpg" alt="">
+
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak">
+    <h2 class="title">Kontak & Media Sosial</h2>
+
+    <div class="kontak">
+      <p><strong>Alamat:</strong> Jl. Siliwangi No.92 Cibatu Garut</p>
+      <p><strong>Telepon:</strong> (0262) 467956</p>
+      <p><strong>Email:</strong> smk_santana2@yahoo.co.id</p>
+
+      <br>
+
+      <h3>Media Sosial</h3>
+      <p>Instagram : @smksantana2</p>
+      <p>Facebook : SMK Santana 2 Cibatu</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © 2026 SMK Santana 2 Cibatu Garut | Website Sekolah
+    </p>
+  </footer>
+
+</body>
+</html>
